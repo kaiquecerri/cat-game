@@ -14,6 +14,8 @@ function grv_step(){
 		vspd = 0
 	} 
 
+
+
 	vspeed = vspd
 }
 
@@ -33,6 +35,8 @@ function grv_step_specific(obj){
 	if place_meeting(x,y+vspd, [obj, obj_wall]){
 		vspd = 0
 	} 
+	
+
 
 	vspeed = vspd
 }

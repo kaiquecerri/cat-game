@@ -28,7 +28,7 @@
   "physicsStartAwake":true,
   "properties":[
     {"$GMObjectProperty":"v2","%Name":"other_id","filters":[],"listItems":[],"multiselect":false,"name":"other_id","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varFriendlyName":"ID do objeto que irá ativar","varType":5,},
-    {"$GMObjectProperty":"v2","%Name":"pressure","filters":[],"listItems":[],"multiselect":false,"name":"pressure","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varFriendlyName":"Se sim, só funciona quando tiver algo em cima (muda a textura)","varType":3,},
+    {"$GMObjectProperty":"v2","%Name":"pressure","filters":[],"listItems":[],"multiselect":false,"name":"pressure","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"True","varFriendlyName":"Se sim, só funciona quando tiver algo em cima (muda a textura)","varType":3,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

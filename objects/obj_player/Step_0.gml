@@ -12,10 +12,25 @@ var key_attack = gamepad_button_check_pressed(0, gp_face3)
 
 #endregion
 
-#region movement
+#region movement (and attack)
 
 var _move = key_right - key_left ;
 hspd = _move * spd
+
+#region attack
+
+if atk_delay_act > 0 {
+	atk_delay_act -= 1
+} else {
+	status = "idle"
+}
+
+if key_attack {
+	attack()
+}
+
+#endregion
+
 if hspd != 0 last_dir = sign(hspd)
 grv_step()
 
@@ -36,20 +51,6 @@ hp_step()
 if hp <= 0 {
 	show_message("PERDEU")
 	game_restart()
-}
-
-#endregion
-
-#region attack
-
-if atk_delay_act > 0 {
-	atk_delay_act -= 1
-} else {
-	status = "idle"
-}
-
-if key_attack {
-	attack()
 }
 
 #endregion
