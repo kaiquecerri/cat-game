@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"hp_create",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"hp_create",
+  "parent":{
+    "name":"Hp",
+    "path":"folders/Scripts/Hp.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

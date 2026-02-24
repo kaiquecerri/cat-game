@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"hp_step",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"hp_step",
+  "parent":{
+    "name":"Hp",
+    "path":"folders/Scripts/Hp.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

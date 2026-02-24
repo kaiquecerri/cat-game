@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"grv_step",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"grv_step",
+  "parent":{
+    "name":"Gravity",
+    "path":"folders/Scripts/Gravity.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
