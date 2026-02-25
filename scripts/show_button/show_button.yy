@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"show_button",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"show_button",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

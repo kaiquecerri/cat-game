@@ -5,7 +5,9 @@ if place_meeting(x,y+1, obj_wall){
 	hspd = spd * dir
 }
 
-grv_step()
+image_xscale = dir
+
+grv_step_specific(obj_enemy_wall)
 hp_step()
 death()
 

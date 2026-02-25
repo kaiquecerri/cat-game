@@ -9,6 +9,9 @@ var key_left = gamepad_button_check(0, gp_padl)
 var key_right = gamepad_button_check(0, gp_padr)
 var key_jump = gamepad_button_check_pressed(0, gp_face1)
 var key_attack = gamepad_button_check_pressed(0, gp_face3)
+var key_restart = gamepad_button_check_pressed(0, gp_face2)
+
+if key_restart game_restart()
 
 #endregion
 

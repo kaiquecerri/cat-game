@@ -1,0 +1,1 @@
+if _self.player_meeting == false instance_destroy(self)
