@@ -1,1 +1,1 @@
-spinstance_destroy(self)
+instance_destroy(self)

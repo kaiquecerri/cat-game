@@ -19,8 +19,6 @@ function hp_draw(show_bar = true, max_hp, hp,xoff = 0, yoff = 0, bar_width = 4, 
 	
 	
 	if (hitting_actual_delay < 20 || hitting_actual_delay > 40) && hitting_actual_delay != 1 {
-	shader_set(sdr_hit)
-	draw_self()
-	shader_reset()
+	draw_self_color(c_white, 0.8)
 	}
 }

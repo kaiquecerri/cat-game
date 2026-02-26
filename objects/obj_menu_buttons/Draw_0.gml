@@ -5,9 +5,15 @@ draw_set_colour(c_gray)
 draw_set_alpha(1)
 
 for(var i=0; i < array_length(options[actual_menu]); i++) {
-	if i == selected draw_set_colour(c_white)
-	else draw_set_colour(c_gray)
+	x_pos = 0
 	y_pos = 54 + (i - (array_length(options[actual_menu])-1)/2) * 16
-	draw_text(8, y_pos, options[actual_menu][i][0])
+	
+	if i == selected {
+		draw_set_colour(c_white)
+		x_pos += 2
+		}
+	else draw_set_colour(c_gray)
+	
+	draw_text(4 + x_pos, y_pos, options[actual_menu][i][0])
 }
 
