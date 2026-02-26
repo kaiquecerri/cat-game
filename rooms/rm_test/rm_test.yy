@@ -66,8 +66,8 @@
   ],
   "name":"rm_test",
   "parent":{
-    "name":"seila",
-    "path":"seila.yyp",
+    "name":"Levels",
+    "path":"folders/Levels.yy",
   },
   "parentRoom":null,
   "physicsSettings":{
