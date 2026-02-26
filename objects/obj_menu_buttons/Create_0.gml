@@ -6,8 +6,12 @@ options = [
 	]
 	,
 	[
+		["Sounds: " + string(round(audio_group_get_gain(ag_sounds) * 100)), sound],
+		["Music: " + string( round(audio_group_get_gain(ag_musics) * 100)), music],
 		["Fullscreen: " + (window_get_fullscreen() ? "true" : "false"), fullscreen],
+		["Reset", reset],
 		["Save and return", start_menu]
+		
 	]
 ]
 
@@ -25,6 +29,9 @@ function start_game() {
 function option() {
 	actual_menu = 1
 	selected = 0
+	options[1][0][0] = "Sounds: " + string(round(audio_group_get_gain(ag_sounds) * 100))
+	options[1][1][0] = "Music: " + string(round(audio_group_get_gain(ag_musics) * 100))
+	options[1][2][0] = "Fullscreen: " + (window_get_fullscreen() ? "true" : "false")
 }
 
 function start_menu() {
@@ -35,7 +42,42 @@ function start_menu() {
 	selected = 0
 }
 
+function sound() {
+	actual_gain = audio_group_get_gain(ag_sounds)
+	
+	actual_gain += 0.1
+	
+	if actual_gain > 1 {
+		actual_gain = 0
+	}
+	
+	audio_group_set_gain(ag_sounds, actual_gain, 0)
+	options[1][0][0] = "Sounds: " + string(round(audio_group_get_gain(ag_sounds) * 100))
+	
+}
+
+function music() {
+	actual_gain = audio_group_get_gain(ag_musics)
+	
+	actual_gain += 0.1
+	
+	if actual_gain > 1 {
+		actual_gain = 0
+	}
+	
+	audio_group_set_gain(ag_musics, actual_gain, 0)
+	options[1][1][0] = "Music: " + string(round(audio_group_get_gain(ag_musics) * 100))
+	
+}
+
 function fullscreen() {
 	window_set_fullscreen(!window_get_fullscreen()) 
-	options[1][0][0] = "Fullscreen: " + (window_get_fullscreen() ? "true" : "false")
+	options[1][2][0] = "Fullscreen: " + (window_get_fullscreen() ? "true" : "false")
+}
+
+function reset() {
+	window_set_fullscreen(0)
+	audio_group_set_gain(ag_musics, 1, 0)
+	audio_group_set_gain(ag_sounds, 1, 0)
+	start_menu()
 }

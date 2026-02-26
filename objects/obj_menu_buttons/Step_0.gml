@@ -18,3 +18,4 @@ if key_use {
 if key_back and actual_menu != 0 {
 	start_menu()
 }
+
