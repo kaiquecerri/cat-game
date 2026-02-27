@@ -1,6 +1,8 @@
 grv_create()
 hp_create(3)
 
+can_move = true;
+
 snd_hurt = snd_cat_hurt
 
 spd = 2;

@@ -5,13 +5,26 @@ var key_right = keyboard_check(ord("D"));
 var key_jump = keyboard_check_pressed(vk_space);
 var key_attack = keyboard_check_pressed(ord("K"));
 */
+if can_move {
 var key_left = gamepad_button_check(0, gp_padl)
 var key_right = gamepad_button_check(0, gp_padr)
 var key_jump = gamepad_button_check_pressed(0, gp_face1)
 var key_attack = gamepad_button_check_pressed(0, gp_face3)
-var key_restart = gamepad_button_check_pressed(0, gp_face2)
+var key_use = gamepad_button_check_pressed(0, gp_face4)
+var key_restart = gamepad_button_check_pressed(0, gp_start)
+} else {
+var key_left = 0
+var key_right = 0
+var key_jump = 0
+var key_attack = 0
+var key_use = 0
+var key_restart = 0
+}
 
-if key_restart game_restart()
+if key_restart  { 
+	self.persistent = false
+	room_goto(rm_menu) 
+	}
 
 #endregion
 
@@ -86,5 +99,3 @@ if !place_meeting(x,y+1, obj_wall) {
 
 #endregion
 
-audio_listener_set_position(0,x,y,0)
-audio_listener_orientation(0, -1, 0, 0, 0, -1);

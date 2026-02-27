@@ -1,0 +1,6 @@
+draw_set_color(c_black)
+draw_set_valign(fa_top)
+draw_set_halign(fa_left)
+draw_set_alpha(image_alpha)
+draw_rectangle(-1,-1,display_get_width()+1,display_get_height()+1,false)
+draw_set_alpha(1)
