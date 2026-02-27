@@ -1,6 +1,8 @@
 grv_create()
 hp_create(3)
 
+instance_create_layer(x,y,layer, obj_hud)
+
 can_move = true;
 walk_sound = audio_play_sound(snd_grass_walk,1,1,0)
 

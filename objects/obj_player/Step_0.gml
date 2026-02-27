@@ -23,6 +23,7 @@ var key_restart = 0
 
 if key_restart  { 
 	self.persistent = false
+	obj_hud.persistent = false
 	room_goto(rm_menu) 
 	}
 
