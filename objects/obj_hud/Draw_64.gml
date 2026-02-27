@@ -11,19 +11,19 @@ draw_set_font(fnt_hud)
 
 draw_set_colour(c_black)
 draw_set_alpha(0.5)
-draw_text_transformed((17*proportionx) + (0.7*proportionx),proportiony+2, "3", proportionx, proportiony,0)
+draw_text_transformed((17*proportionx) + (0.7*proportionx),proportiony+2, string(obj_player.hp), proportionx, proportiony,0)
 draw_set_alpha(1.0)
 
 draw_set_colour(c_white)
-draw_text_transformed(17*proportionx,proportiony, "3", proportionx, proportiony,0)
+draw_text_transformed(17*proportionx,proportiony, string(obj_player.hp), proportionx, proportiony,0)
 
 draw_set_halign(fa_right)
 draw_set_valign(fa_top)
 
 draw_set_colour(c_black)
 draw_set_alpha(0.5)
-draw_text_transformed(display_get_gui_width()-(17*proportionx) + (0.7*proportionx),proportiony+2, "3", proportionx, proportiony,0)
+draw_text_transformed(display_get_gui_width()-(17*proportionx) + (0.7*proportionx),proportiony+2, string(global.current_level_coins), proportionx, proportiony,0)
 draw_set_alpha(1.0)
 
 draw_set_colour(c_white)
-draw_text_transformed(display_get_gui_width()-(17*proportionx),proportiony, "3", proportionx, proportiony,0)
+draw_text_transformed(display_get_gui_width()-(17*proportionx),proportiony, string(global.current_level_coins), proportionx, proportiony,0)

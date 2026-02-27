@@ -1,6 +1,6 @@
 options = [
 	[
-		["Play", start_game],
+		["Play", saves],
 		["Options", option],
 		["Exit", game_end]
 	]
@@ -11,6 +11,13 @@ options = [
 		["Fullscreen: " + (window_get_fullscreen() ? "true" : "false"), fullscreen],
 		["Reset", reset],
 		["Save and return", start_menu]
+		
+	],
+	[
+		["Save 1", nothing],
+		["Save 2", nothing],
+		["Save 3", nothing],
+		["Return", start_menu]
 		
 	]
 ]
@@ -25,6 +32,12 @@ function nothing() {
 function start_game() {
 	room_goto(rm_test)
 }	
+
+function saves() {
+	actual_menu = 2
+	selected = 0
+}
+
 
 function option() {
 	actual_menu = 1
