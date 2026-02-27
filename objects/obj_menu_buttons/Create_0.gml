@@ -23,7 +23,7 @@ function nothing() {
 }
 
 function start_game() {
-	room_goto(rm_1_1)
+	room_goto(rm_test)
 }	
 
 function option() {

@@ -47,7 +47,6 @@ image_xscale = last_dir
 
 #region life
 
-if keyboard_check_pressed(ord("H")) hit(1)
 
 hp_step()
 
@@ -86,3 +85,6 @@ if !place_meeting(x,y+1, obj_wall) {
 
 
 #endregion
+
+audio_listener_set_position(0,x,y,0)
+audio_listener_orientation(0, -1, 0, 0, 0, -1);

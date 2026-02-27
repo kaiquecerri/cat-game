@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_cat_anger",
+  "audioGroupId":{
+    "name":"ag_sounds",
+    "path":"audiogroups/ag_sounds",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.3920635,
+  "exportDir":"",
+  "name":"snd_cat_anger",
+  "parent":{
+    "name":"Cat",
+    "path":"folders/Sounds/Cat.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_cat_anger.wav",
+  "volume":1.0,
+}
