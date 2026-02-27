@@ -2,6 +2,7 @@ grv_create()
 hp_create(3)
 
 can_move = true;
+walk_sound = audio_play_sound(snd_grass_walk,1,1,0)
 
 snd_hurt = snd_cat_hurt
 

@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_grass_walk",
+  "audioGroupId":{
+    "name":"ag_sounds",
+    "path":"audiogroups/ag_sounds",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":53.74939,
+  "exportDir":"",
+  "name":"snd_grass_walk",
+  "parent":{
+    "name":"Walk",
+    "path":"folders/Sounds/Walk.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_grass_walk.wav",
+  "volume":1.0,
+}

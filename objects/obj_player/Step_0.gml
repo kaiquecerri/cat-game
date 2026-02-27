@@ -99,3 +99,14 @@ if !place_meeting(x,y+1, obj_wall) {
 
 #endregion
 
+#region sound
+
+if hspd != 0 and place_meeting(x,y+1, obj_wall) {
+wall = instance_place(x,y+1, obj_wall)
+if !audio_is_playing(wall.walk_sound)
+walk_sound = audio_play_sound(wall.walk_sound,1,1)
+} else {
+	audio_stop_sound(walk_sound)
+}
+
+#endregion

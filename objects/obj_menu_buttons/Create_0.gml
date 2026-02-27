@@ -78,6 +78,6 @@ function fullscreen() {
 function reset() {
 	window_set_fullscreen(0)
 	audio_group_set_gain(ag_musics, 1, 0)
-	audio_group_set_gain(ag_sounds, 1, 0)
+	audio_group_set_gain(ag_walk, 1, 0)
 	start_menu()
 }
