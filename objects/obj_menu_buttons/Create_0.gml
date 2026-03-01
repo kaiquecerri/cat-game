@@ -2,6 +2,7 @@ options = [
 	[
 		["Play", saves],
 		["Options", option],
+		["Controls", controls],
 		["Exit", game_end]
 	]
 	,
@@ -45,6 +46,10 @@ function option() {
 	options[1][0][0] = "Sounds: " + string(round(audio_group_get_gain(ag_sounds) * 100))
 	options[1][1][0] = "Music: " + string(round(audio_group_get_gain(ag_musics) * 100))
 	options[1][2][0] = "Fullscreen: " + (window_get_fullscreen() ? "true" : "false")
+}
+
+function controls(){
+	room_goto(rm_controls)
 }
 
 function start_menu() {
