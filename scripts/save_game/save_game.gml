@@ -11,6 +11,7 @@ function save_game(savestate){
 }
 
 function load_game(savestate){
+	global.savestate = savestate
 	savestate = string(savestate)
 	ini_open("save.ini")
 	global.level = asset_get_index(ini_read_string("save"+savestate, "level", "rm_1_1"))
@@ -21,5 +22,12 @@ function load_game(savestate){
 	ini_close()
 }
 
+function load_exist(savestate) {
+	savestate = string(savestate)
+	ini_open("save.ini")
+	exists = ini_read_string("save"+savestate, "level", -1)
+	if exists != -1 return true;
+	else return false;
+}
 
 

@@ -72,7 +72,6 @@
     {"id":{"name":"obj_player_old","path":"objects/obj_player_old/obj_player_old.yy",},},
     {"id":{"name":"obj_player_topview","path":"objects/obj_player_topview/obj_player_topview.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
-    {"id":{"name":"obj_save_game","path":"objects/obj_save_game/obj_save_game.yy",},},
     {"id":{"name":"obj_temporary_wall","path":"objects/obj_temporary_wall/obj_temporary_wall.yy",},},
     {"id":{"name":"obj_text_alert","path":"objects/obj_text_alert/obj_text_alert.yy",},},
     {"id":{"name":"obj_transition","path":"objects/obj_transition/obj_transition.yy",},},

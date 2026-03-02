@@ -22,6 +22,12 @@ options = [
 	]
 ]
 
+for(var i = 0; i <= 2; i++) {
+	if !load_exist(i) {
+		options[2][i][0] = "New Save"
+	}
+}
+
 actual_menu = 0
 selected = 0
 delay = 0
