@@ -18,3 +18,4 @@ if global.control_mode == "gamepad" {
 }
 
 set_buttons(global.control_mode)
+save_config()

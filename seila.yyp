@@ -86,6 +86,7 @@
     {"id":{"name":"create_particle","path":"scripts/create_particle/create_particle.yy",},},
     {"id":{"name":"draw_self_color","path":"scripts/draw_self_color/draw_self_color.yy",},},
     {"id":{"name":"draw_sprite_ext_color","path":"scripts/draw_sprite_ext_color/draw_sprite_ext_color.yy",},},
+    {"id":{"name":"gamepad_anybutton","path":"scripts/gamepad_anybutton/gamepad_anybutton.yy",},},
     {"id":{"name":"grv_create","path":"scripts/grv_create/grv_create.yy",},},
     {"id":{"name":"grv_step","path":"scripts/grv_step/grv_step.yy",},},
     {"id":{"name":"hp_create","path":"scripts/hp_create/hp_create.yy",},},

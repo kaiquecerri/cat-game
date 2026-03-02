@@ -2,7 +2,6 @@ options = [
 	[
 		["Play", saves],
 		["Options", option],
-		["Controls", controls],
 		["Exit", game_end]
 	]
 	,
@@ -15,7 +14,7 @@ options = [
 		
 	],
 	[
-		["Save 1", nothing],
+		["Save 1", start_game],
 		["Save 2", nothing],
 		["Save 3", nothing],
 		["Return", start_menu]
@@ -25,6 +24,7 @@ options = [
 
 actual_menu = 0
 selected = 0
+delay = 0
 
 function nothing() {
 	show_debug_message("apertou")

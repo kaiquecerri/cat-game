@@ -10,8 +10,8 @@
   "name":"obj_controls",
   "overriddenProperties":[],
   "parent":{
-    "name":"Menu",
-    "path":"folders/Menu.yy",
+    "name":"Not Used",
+    "path":"folders/Not Used.yy",
   },
   "parentObjectId":null,
   "persistent":false,

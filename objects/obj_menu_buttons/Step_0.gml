@@ -1,17 +1,17 @@
-if global.control_mode == "gamepad" {
-var key_up = gamepad_button_check_pressed(0, global.keys.walk_up)
-var key_down = gamepad_button_check_pressed(0, global.keys.walk_down)
-var key_use = gamepad_button_check_pressed(0, global.keys.use)
-var key_back = gamepad_button_check_pressed(0, global.keys.back)
+var key_up = global.key_up
+var key_down = global.key_down
+var key_use = global.key_jump
+var key_back = global.key_back
+
+if delay <= 0 and (key_down or key_up) {
+	selected += key_down - key_up
+	delay = 10
 } else {
-var key_up = keyboard_check_pressed(global.keys.walk_up)
-var key_down = keyboard_check_pressed(global.keys.walk_down)
-var key_use = keyboard_check_pressed(global.keys.walk_up)
-var key_back = keyboard_check_pressed(global.keys.walk_up)
+	if key_down == 0 and key_up == 0 {
+		delay = 0
+		}
+	delay -= 1
 }
-
-
-selected += key_down - key_up
 
 if selected > array_length(options[actual_menu])-1
 selected = 0

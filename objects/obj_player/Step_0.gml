@@ -6,12 +6,12 @@ var key_jump = keyboard_check_pressed(vk_space);
 var key_attack = keyboard_check_pressed(ord("K"));
 */
 if can_move {
-var key_left = gamepad_button_check(0, gp_padl)
-var key_right = gamepad_button_check(0, gp_padr)
-var key_jump = gamepad_button_check_pressed(0, gp_face1)
-var key_attack = gamepad_button_check_pressed(0, gp_face3)
-var key_use = gamepad_button_check_pressed(0, gp_face4)
-var key_restart = gamepad_button_check_pressed(0, gp_start)
+var key_left = global.key_left
+var key_right = global.key_right
+var key_jump = global.key_jump
+var key_attack = global.key_attack
+var key_use = global.key_use
+var key_restart = global.key_menu
 } else {
 var key_left = 0
 var key_right = 0
