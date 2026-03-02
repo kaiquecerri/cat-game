@@ -20,7 +20,7 @@ if selected < 0
 selected = array_length(options[actual_menu])-1
 
 if key_use {
-	options[actual_menu][selected][1]()
+	options[actual_menu][selected][1](selected)
 }
 
 if key_back and actual_menu != 0 {

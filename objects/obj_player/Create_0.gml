@@ -1,5 +1,5 @@
+hp_create(global.hp_max, 60, global.hp)
 grv_create()
-hp_create(3)
 
 instance_create_layer(x,y,layer, obj_hud)
 

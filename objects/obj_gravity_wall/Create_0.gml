@@ -1,6 +1,5 @@
 grv_create()
 
-
 snd_hurt = snd_crate;
 
 function hit(force, sound_, who) {

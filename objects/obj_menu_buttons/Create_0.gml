@@ -14,9 +14,9 @@ options = [
 		
 	],
 	[
-		["Save 1", start_game],
-		["Save 2", nothing],
-		["Save 3", nothing],
+		["Save 1", load_game],
+		["Save 2", load_game],
+		["Save 3", load_game],
 		["Return", start_menu]
 		
 	]
@@ -29,10 +29,6 @@ delay = 0
 function nothing() {
 	show_debug_message("apertou")
 }
-
-function start_game() {
-	room_goto(rm_test)
-}	
 
 function saves() {
 	actual_menu = 2
