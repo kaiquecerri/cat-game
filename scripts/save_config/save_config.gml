@@ -28,8 +28,10 @@ function set_buttons(input_option){
 			"walk_down" : ord("S"),
 			"jump" : vk_space,
 			"attack" : ord("K"),
-			"use" : ord("J"),
-			"back": vk_escape
+			"use" : ord("F"),
+			"back": vk_backspace,
+			"menu" : vk_escape
+			
 		}
 	}
 	
@@ -42,8 +44,42 @@ function set_buttons(input_option){
 			"jump" : gp_face1,
 			"attack" : gp_face3,
 			"use" : gp_face4,
-			"back": gp_face2
+			"back": gp_face2,
+			"menu" : gp_start
+		}
+	}
+}
+
+function button_name(btn) {
+	if global.control_mode == "gamepad" {
+		switch(btn) {
+			case global.keys.walk_up: return "UP";
+			case global.keys.walk_down: return "DOWN";
+			case global.keys.walk_left: return "LEFT";
+			case global.keys.walk_right: return "RIGHT";
+			case global.keys.jump: return "A";
+			case global.keys.attack: return "X";
+			case global.keys.use: return "Y";
+			case global.keys.back: return "B";
+			case global.keys.menu: return "START";
+			default: return "";
+		}
+	} else {
+		switch(btn) {
+			case global.keys.walk_up: return "W";
+			case global.keys.walk_down: return "S";
+			case global.keys.walk_left: return "A";
+			case global.keys.walk_right: return "D";
+			case global.keys.jump: return "SPACE";
+			case global.keys.attack: return "K";
+			case global.keys.use: return "F";
+			case global.keys.back: return "BACKSPACE";
+			case global.keys.menu: return "ESCAPE";
+			default: return "";
 		}
 	}
 	
-}
+} 
+
+
+
