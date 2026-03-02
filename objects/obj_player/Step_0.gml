@@ -21,11 +21,7 @@ var key_use = 0
 var key_restart = 0
 }
 
-if key_restart  { 
-	self.persistent = false
-	obj_hud.persistent = false
-	room_goto(rm_menu) 
-	}
+
 
 #endregion
 
@@ -111,3 +107,12 @@ walk_sound = audio_play_sound(wall.walk_sound,1,1)
 }
 
 #endregion
+
+if key_restart  { 
+	instance_create_layer(x,y,layer,obj_pause_menu)
+	/*
+	self.persistent = false
+	obj_hud.persistent = false
+	room_goto(rm_menu) 
+	*/
+	}

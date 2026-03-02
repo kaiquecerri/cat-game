@@ -67,6 +67,7 @@
     {"id":{"name":"obj_menu_buttons","path":"objects/obj_menu_buttons/obj_menu_buttons.yy",},},
     {"id":{"name":"obj_music_controller","path":"objects/obj_music_controller/obj_music_controller.yy",},},
     {"id":{"name":"obj_particle","path":"objects/obj_particle/obj_particle.yy",},},
+    {"id":{"name":"obj_pause_menu","path":"objects/obj_pause_menu/obj_pause_menu.yy",},},
     {"id":{"name":"obj_player_old","path":"objects/obj_player_old/obj_player_old.yy",},},
     {"id":{"name":"obj_player_topview","path":"objects/obj_player_topview/obj_player_topview.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},

@@ -53,3 +53,7 @@ if global.control_mode == "keyboard" {
 	global.key_back = keyboard_check_pressed(global.keys.back) 
 	global.key_menu = keyboard_check_pressed(global.keys.menu) 
 }
+
+show_debug_message(global.key_use)
+show_debug_message(global.control_mode)
+show_debug_message(global.keys.use)
