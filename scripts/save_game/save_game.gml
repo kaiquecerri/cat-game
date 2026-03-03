@@ -26,8 +26,16 @@ function load_exist(savestate) {
 	savestate = string(savestate)
 	ini_open("save.ini")
 	exists = ini_read_string("save"+savestate, "level", -1)
+	ini_close()
 	if exists != -1 return true;
 	else return false;
+	
 }
 
+function delete_save(savestate) {
+	savestate = string(savestate)
+	ini_open("save.ini")
+	ini_section_delete("save"+savestate)
+	ini_close()
+}
 
