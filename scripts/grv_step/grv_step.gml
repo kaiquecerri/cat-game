@@ -14,8 +14,6 @@ function grv_step(){
 		vspd = 0
 	} 
 
-
-
 	vspeed = vspd
 }
 

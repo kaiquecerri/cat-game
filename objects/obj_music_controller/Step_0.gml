@@ -9,7 +9,6 @@ if room != actual_level {
 		fade_music(music_to_play)
 	}
 	
-	show_debug_message("mudou")
 }
 
 

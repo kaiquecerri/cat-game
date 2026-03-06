@@ -18,7 +18,7 @@ function load_game(savestate){
 	global.coins = ini_read_real("save"+savestate, "coins", 0)
 	global.hp = ini_read_real("save"+savestate, "hp", 3)
 	global.hp_max = ini_read_real("save"+savestate, "hp_max", 3)
-	transition(rm_load_save, 0, 0)
+	transition(rm_load_level, 0, 0)
 	ini_close()
 }
 

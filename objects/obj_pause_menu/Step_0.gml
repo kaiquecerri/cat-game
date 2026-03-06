@@ -4,7 +4,7 @@ if global.key_jump {
 		instance_activate_all()
 		return
 	} else {
-		room_goto(rm_menu)
+		transition(rm_menu,0,0)
 	}
 }
 if global.key_menu {
