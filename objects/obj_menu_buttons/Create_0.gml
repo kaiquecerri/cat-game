@@ -16,7 +16,7 @@ options = [
 	[
 		["Save 1", load_game],
 		["Save 2", load_game],
-		["Save 3", level_map],
+		["Save 3", load_game],
 		["Return", start_menu]
 		
 	]
@@ -39,10 +39,6 @@ function nothing() {
 function saves() {
 	actual_menu = 2
 	selected = 0
-}
-
-function level_map() {
-	room_goto(rm_levels)
 }
 
 
