@@ -14,9 +14,9 @@ options = [
 		
 	],
 	[
-		["Save 1", load_game],
-		["Save 2", load_game],
-		["Save 3", load_game],
+		["Save 1", load_save],
+		["Save 2", load_save],
+		["Save 3", load_save],
 		["Return", start_menu]
 		
 	]
@@ -27,10 +27,15 @@ for(var i = 0; i <= 2; i++) {
 		options[2][i][0] = "New Save"
 	}
 }
-
+can_use = true
 actual_menu = 0
 selected = 0
 delay = 0
+
+function load_save(i) {
+	can_use = false
+	load_game(i)
+}
 
 function nothing() {
 	show_debug_message("apertou")

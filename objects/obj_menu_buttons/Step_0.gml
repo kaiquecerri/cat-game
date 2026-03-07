@@ -1,8 +1,16 @@
 var key_up = global.key_up
+if can_use == true {
 var key_down = global.key_down
 var key_use = global.key_jump
 var key_back = global.key_back
 var key_delete = global.key_attack
+} else {
+var key_down = 0
+var key_use = 0
+var key_back = 0
+var key_delete = 0
+}
+
 
 if delay <= 0 and (key_down or key_up) {
 	selected += key_down - key_up
