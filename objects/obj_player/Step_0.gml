@@ -61,8 +61,10 @@ image_xscale = last_dir
 hp_step()
 
 if hp <= 0 {
-	show_message("PERDEU")
-	game_restart()
+	can_move = false
+	if !instance_exists(obj_gameover) {
+		instance_create_layer(x,y,layer,obj_gameover)
+	}
 }
 
 #endregion

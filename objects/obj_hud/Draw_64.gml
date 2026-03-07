@@ -1,3 +1,4 @@
+if instance_exists(obj_player) {
 draw_set_halign(fa_left)
 draw_set_valign(fa_top)
 
@@ -27,3 +28,4 @@ draw_set_alpha(1.0)
 
 draw_set_colour(c_white)
 draw_text_transformed(display_get_gui_width()-(17*proportionx),proportiony, string(global.current_level_coins), proportionx, proportiony,0)
+}

@@ -1,4 +1,3 @@
-open = false
 player_meeting = false
 
 function activate() {

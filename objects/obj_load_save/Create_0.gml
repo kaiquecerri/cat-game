@@ -1,7 +1,8 @@
 obj_transition.persistent = false
 instance_destroy(obj_transition)
+if !layer_exists("player")
 layer_p = layer_create(300, "player")
-instance_create_layer(0,0, layer_p, obj_player)
+instance_create_layer(0,0, "player", obj_player)
 global.current_level_coins = 0
 
 switch(global.level) {
