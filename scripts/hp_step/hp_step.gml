@@ -3,4 +3,7 @@ function hp_step(){
 		hitting_actual_delay -= 1
 	}
 	
+	if hp > hp_max hp = hp_max
+	
 }
+

@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"spr_cobblestone",
   "bboxMode":0,
-  "bbox_bottom":15,
+  "bbox_bottom":159,
   "bbox_left":0,
   "bbox_right":15,
   "bbox_top":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"ac5e280f-b941-4747-91d1-4596bd804064","name":"ac5e280f-b941-4747-91d1-4596bd804064","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f7e27f5f-97b3-4c95-a510-a7441c837732","name":"f7e27f5f-97b3-4c95-a510-a7441c837732","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
-  "height":16,
+  "height":160,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"1a8caa97-0072-45dc-a2da-7dc178e93632","blendMode":0,"displayName":"default","isLocked":false,"name":"1a8caa97-0072-45dc-a2da-7dc178e93632","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"78ae0a9f-c5fb-4338-9991-a68745ef42f7","blendMode":0,"displayName":"default","isLocked":false,"name":"78ae0a9f-c5fb-4338-9991-a68745ef42f7","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_cobblestone",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"ac5e280f-b941-4747-91d1-4596bd804064","path":"sprites/spr_cobblestone/spr_cobblestone.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"cd0f042d-8977-4b21-955b-2d8e15dffa2c","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f7e27f5f-97b3-4c95-a510-a7441c837732","path":"sprites/spr_cobblestone/spr_cobblestone.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"ab4c44eb-5b3a-4a36-97f2-3e059b4968cb","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
