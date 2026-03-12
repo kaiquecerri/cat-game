@@ -51,7 +51,7 @@ function level_complete(actual_room) {
 	levels = [
 		["introduction", rm_test],
 		["1_1", rm_1_1],
-		["1_2", rm_base]
+		["1_2", rm_1_2]
 	]
 	
 	var _f = function(value){
