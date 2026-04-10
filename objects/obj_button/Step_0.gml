@@ -11,6 +11,8 @@ if place_meeting(x,y, [obj_player, obj_gravity_wall]) {
 		}
 } else if pressure {
 	pressed = false;
+	if other_id != noone {
 	other_id.deactivate()
+	}
 }
 
