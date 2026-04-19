@@ -8,6 +8,7 @@ if half_complete == false {
 
 if image_alpha >= 1 {
 	gc_collect() //apaga tudo que é desnecessario da memoria
+	if room != next_level
 	room_goto(next_level)
 	if instance_exists(obj_player) {
 	obj_player.x = next_x
