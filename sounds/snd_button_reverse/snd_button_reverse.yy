@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_button_reverse",
+  "audioGroupId":{
+    "name":"ag_sounds",
+    "path":"audiogroups/ag_sounds",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.0294105,
+  "exportDir":"",
+  "name":"snd_button_reverse",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_button_reverse.wav",
+  "volume":1.0,
+}
