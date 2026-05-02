@@ -8,5 +8,5 @@ var _camY = round((obj_player.y - _cam_height/1.7)/1.2)*1.2
 
 _camX = clamp(_camX, 0, room_width - _cam_width)
 _camY = clamp(_camY, 0, room_height - _cam_height)
-
 camera_set_view_pos(view_camera[0], _camX, _camY)
+

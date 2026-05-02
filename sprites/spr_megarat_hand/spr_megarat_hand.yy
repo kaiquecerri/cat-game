@@ -1,8 +1,8 @@
 {
   "$GMSprite":"v2",
   "%Name":"spr_megarat_hand",
-  "bboxMode":0,
-  "bbox_bottom":23,
+  "bboxMode":2,
+  "bbox_bottom":6,
   "bbox_left":0,
   "bbox_right":12,
   "bbox_top":0,
@@ -13,7 +13,6 @@
   "For3D":false,
   "frames":[
     {"$GMSpriteFrame":"v1","%Name":"6427a051-0c58-4547-8b1a-25514265a1b3","name":"6427a051-0c58-4547-8b1a-25514265a1b3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"196eaafd-5bc6-44d2-8392-1a7860393249","name":"196eaafd-5bc6-44d2-8392-1a7860393249","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -24,7 +23,7 @@
   ],
   "name":"spr_megarat_hand",
   "nineSlice":null,
-  "origin":0,
+  "origin":7,
   "parent":{
     "name":"mega_rat",
     "path":"folders/Sprites/mega_rat.yy",
@@ -50,7 +49,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":2.0,
+    "length":1.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -60,7 +59,7 @@
     },
     "name":"spr_megarat_hand",
     "playback":1,
-    "playbackSpeed":30.0,
+    "playbackSpeed":0.0,
     "playbackSpeedType":0,
     "resourceType":"GMSequence",
     "resourceVersion":"2.0",
@@ -72,15 +71,12 @@
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
                 "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6427a051-0c58-4547-8b1a-25514265a1b3","path":"sprites/spr_megarat_hand/spr_megarat_hand.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"4206c267-9dfe-4194-90c5-13b227131856","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"196eaafd-5bc6-44d2-8392-1a7860393249","path":"sprites/spr_megarat_hand/spr_megarat_hand.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"f9d54ad4-3b6b-4258-acf1-633b894c140c","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
     "volume":1.0,
-    "xorigin":0,
-    "yorigin":0,
+    "xorigin":6,
+    "yorigin":24,
   },
   "swatchColours":null,
   "swfPrecision":0.5,
@@ -90,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":13,
+  "width":12,
 }
