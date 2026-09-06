@@ -17,3 +17,4 @@ if hp <= 0 and !dead {
 	audio_play_sound(snd_scream, 100, 0)
 	alarm[0] = 240
 }
+

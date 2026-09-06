@@ -46,6 +46,7 @@
   ],
   "ForcedPrefabProjectReferences":[],
   "IncludedFiles":[
+    {"$GMIncludedFile":"","%Name":"ending.mp4","CopyToMask":-1,"filePath":"datafiles","name":"ending.mp4","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"intro.mp4","CopyToMask":-1,"filePath":"datafiles","name":"intro.mp4","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
   ],
   "isEcma":false,
@@ -57,6 +58,7 @@
   "resources":[
     {"id":{"name":"fnt_hud","path":"fonts/fnt_hud/fnt_hud.yy",},},
     {"id":{"name":"fnt_menu","path":"fonts/fnt_menu/fnt_menu.yy",},},
+    {"id":{"name":"ob_ending","path":"objects/ob_ending/ob_ending.yy",},},
     {"id":{"name":"obj_button","path":"objects/obj_button/obj_button.yy",},},
     {"id":{"name":"obj_camera","path":"objects/obj_camera/obj_camera.yy",},},
     {"id":{"name":"obj_coin","path":"objects/obj_coin/obj_coin.yy",},},
@@ -122,6 +124,8 @@
     {"id":{"name":"sh_color_overlay","path":"shaders/sh_color_overlay/sh_color_overlay.yy",},},
     {"id":{"name":"msc_castle_battle","path":"sounds/msc_castle_battle/msc_castle_battle.yy",},},
     {"id":{"name":"msc_castle","path":"sounds/msc_castle/msc_castle.yy",},},
+    {"id":{"name":"msc_ending","path":"sounds/msc_ending/msc_ending.yy",},},
+    {"id":{"name":"msc_intro","path":"sounds/msc_intro/msc_intro.yy",},},
     {"id":{"name":"msc_test_1","path":"sounds/msc_test_1/msc_test_1.yy",},},
     {"id":{"name":"msc_test","path":"sounds/msc_test/msc_test.yy",},},
     {"id":{"name":"snd_button_reverse","path":"sounds/snd_button_reverse/snd_button_reverse.yy",},},

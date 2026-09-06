@@ -1,1 +1,1 @@
-room_goto(rm_menu)
+transition(rm_ending,0,0)

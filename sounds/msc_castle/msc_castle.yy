@@ -2,8 +2,8 @@
   "$GMSound":"v2",
   "%Name":"msc_castle",
   "audioGroupId":{
-    "name":"audiogroup_default",
-    "path":"audiogroups/audiogroup_default",
+    "name":"ag_musics",
+    "path":"audiogroups/ag_musics",
   },
   "bitDepth":1,
   "channelFormat":0,
