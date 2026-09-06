@@ -12,3 +12,7 @@ function fade_music(music_name) {
 	alarm[0] = 30
 }
 
+function change_music(music_name) {
+	music_to_play = music_name
+	fade_music(music_name)
+}

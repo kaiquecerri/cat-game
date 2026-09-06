@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"msc_castle_battle",
+  "audioGroupId":{
+    "name":"ag_musics",
+    "path":"audiogroups/ag_musics",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":179.79211,
+  "exportDir":"",
+  "name":"msc_castle_battle",
+  "parent":{
+    "name":"Musics",
+    "path":"folders/Sounds/Musics.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"msc_castle_battle.mp3",
+  "volume":1.0,
+}

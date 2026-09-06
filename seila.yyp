@@ -48,7 +48,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.4.222",
+    "IDEVersion":"2026.0.0.16",
   },
   "name":"seila",
   "resources":[
@@ -114,6 +114,8 @@
     {"id":{"name":"transition","path":"scripts/transition/transition.yy",},},
     {"id":{"name":"sdr_hit","path":"shaders/sdr_hit/sdr_hit.yy",},},
     {"id":{"name":"sh_color_overlay","path":"shaders/sh_color_overlay/sh_color_overlay.yy",},},
+    {"id":{"name":"msc_castle_battle","path":"sounds/msc_castle_battle/msc_castle_battle.yy",},},
+    {"id":{"name":"msc_castle","path":"sounds/msc_castle/msc_castle.yy",},},
     {"id":{"name":"msc_test_1","path":"sounds/msc_test_1/msc_test_1.yy",},},
     {"id":{"name":"msc_test","path":"sounds/msc_test/msc_test.yy",},},
     {"id":{"name":"snd_button_reverse","path":"sounds/snd_button_reverse/snd_button_reverse.yy",},},
@@ -126,7 +128,9 @@
     {"id":{"name":"snd_door","path":"sounds/snd_door/snd_door.yy",},},
     {"id":{"name":"snd_grass_walk","path":"sounds/snd_grass_walk/snd_grass_walk.yy",},},
     {"id":{"name":"snd_hp","path":"sounds/snd_hp/snd_hp.yy",},},
+    {"id":{"name":"snd_punch","path":"sounds/snd_punch/snd_punch.yy",},},
     {"id":{"name":"snd_rat_hurt","path":"sounds/snd_rat_hurt/snd_rat_hurt.yy",},},
+    {"id":{"name":"snd_scream","path":"sounds/snd_scream/snd_scream.yy",},},
     {"id":{"name":"snd_test","path":"sounds/snd_test/snd_test.yy",},},
     {"id":{"name":"snd_wooden_walk","path":"sounds/snd_wooden_walk/snd_wooden_walk.yy",},},
     {"id":{"name":"spr_button_2","path":"sprites/spr_button_2/spr_button_2.yy",},},
