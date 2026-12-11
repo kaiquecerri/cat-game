@@ -9,7 +9,7 @@ A small 2D pixel-art platformer about a black cat on a mission to rescue his ora
 ## Dedication
 
 <!-- Edit this section with your own dedication. -->
-> *Write your dedication to Yasmin here.*
+> *Fiz esse jogo com muito amor, pensando em você, minha gatinha. Feliz primeiro ano de namoro (de muitos outros).*
 
 ## Download and play
 
