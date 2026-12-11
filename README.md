@@ -2,7 +2,14 @@
 
 A small 2D pixel-art platformer about a black cat on a mission to rescue his orange friend. Cross three levels — a meadow, a cave and a castle — collect coins, dodge mice and face the giant rat boss. Made with GameMaker.
 
+> A game I made for my girlfriend, Yasmin. ❤️
+
 ![Main menu](docs/screenshots/02-menu.png)
+
+## Dedication
+
+<!-- Edit this section with your own dedication. -->
+> *Write your dedication to Yasmin here.*
 
 ## Download and play
 
