@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":79.64445,
+  "duration":49.95138,
   "exportDir":"",
   "name":"msc_castle",
   "parent":{
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"msc_castle.mp3",
+  "soundFile":"msc_castle.ogg",
   "volume":1.0,
 }

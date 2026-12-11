@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":179.79211,
+  "duration":123.42859,
   "exportDir":"",
   "name":"msc_castle_battle",
   "parent":{
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"msc_castle_battle.mp3",
+  "soundFile":"msc_castle_battle.ogg",
   "volume":1.0,
 }

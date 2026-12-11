@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":87.82368,
+  "duration":105.93104,
   "exportDir":"",
   "name":"msc_test_1",
   "parent":{
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"msc_test_1.mp3",
+  "soundFile":"msc_test_1.ogg",
   "volume":1.0,
 }

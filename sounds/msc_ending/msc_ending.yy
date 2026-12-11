@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":177.07538,
+  "duration":329.67998,
   "exportDir":"",
   "name":"msc_ending",
   "parent":{
@@ -20,7 +20,7 @@
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
-  "sampleRate":44100,
-  "soundFile":"msc_ending.mp3",
+  "sampleRate":48000,
+  "soundFile":"msc_ending.ogg",
   "volume":1.0,
 }
