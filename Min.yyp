@@ -1,6 +1,6 @@
 {
   "$GMProject":"v1",
-  "%Name":"seila",
+  "%Name":"Min",
   "AudioGroups":[
     {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
     {"$GMAudioGroup":"v1","%Name":"ag_sounds","exportDir":"","name":"ag_sounds","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
@@ -54,7 +54,7 @@
   "MetaData":{
     "IDEVersion":"2026.0.0.16",
   },
-  "name":"seila",
+  "name":"Min",
   "resources":[
     {"id":{"name":"fnt_hud","path":"fonts/fnt_hud/fnt_hud.yy",},},
     {"id":{"name":"fnt_menu","path":"fonts/fnt_menu/fnt_menu.yy",},},
